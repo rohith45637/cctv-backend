@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="100%" role="img" aria-labelledby="arch-title">
+  <title id="arch-title">CCTV Security Core — Verified System Architecture</title>
+  <rect x="0" y="0" width="1200" height="460" fill="#151515"/>
+
+  <!-- Outer Layered 3D Frame -->
+  <rect x="20" y="20" width="1164" height="424" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="12" y="12" width="1164" height="424" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <rect x="34" y="12" width="180" height="5" fill="#C58B62"/>
+
+  <!-- Header -->
+  <text x="34" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#C58B62">VERIFIED SYSTEM ARCHITECTURE</text>
+  <text x="34" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#E5E7EB">CCTV Security Core</text>
+  <text x="1150" y="78" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#C58B62">MODULE 2 // STEPS 13 &amp; 14 VERIFIED BACKEND</text>
+  <line x1="34" y1="92" x2="1150" y2="92" stroke="#C58B62" stroke-width="1.25"/>
+
+  <line x1="301" y1="262" x2="317" y2="262" stroke="#C58B62" stroke-width="2"/>
+  <polygon points="317,257 323,262 317,267" fill="#C58B62"/>
+  <rect x="40" y="110" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="34" y="104" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.2"/>
+  <rect x="34" y="104" width="264" height="34" rx="10" fill="#C58B62"/>
+  <rect x="34" y="128" width="264" height="10" fill="#C58B62"/>
+  <text x="166" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">01 // INTEGRATIONS</text>
+  <rect x="48" y="156" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="48" y="164" width="4" height="60" fill="#C58B62"/>
+  <text x="62" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">AI Video Service</text>
+  <text x="62" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">Port 8010 Upstream</text>
+  <text x="62" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">/api/integrations</text>
+  <text x="62" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Detection Events</text>
+  <rect x="48" y="242" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="48" y="250" width="4" height="60" fill="#C58B62"/>
+  <text x="62" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">AI Agent Engine</text>
+  <text x="62" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">Port 8020 Upstream</text>
+  <text x="62" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Step 13 Reasoning</text>
+  <text x="62" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Structured Validation</text>
+  <rect x="48" y="328" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="48" y="336" width="4" height="60" fill="#C58B62"/>
+  <text x="62" y="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Frontend Copilot</text>
+  <text x="62" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">JWT Bearer Auth</text>
+  <text x="62" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">RBAC Scoped Query</text>
+  <text x="62" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Grounded Responses</text>
+  <line x1="589" y1="262" x2="605" y2="262" stroke="#C58B62" stroke-width="2"/>
+  <polygon points="605,257 611,262 605,267" fill="#C58B62"/>
+  <rect x="328" y="110" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="322" y="104" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.2"/>
+  <rect x="322" y="104" width="264" height="34" rx="10" fill="#C58B62"/>
+  <rect x="322" y="128" width="264" height="10" fill="#C58B62"/>
+  <text x="454" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">02 // API &amp; RBAC</text>
+  <rect x="336" y="156" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="336" y="164" width="4" height="60" fill="#C58B62"/>
+  <text x="350" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">FastAPI App</text>
+  <text x="350" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">src/main.py (:8000)</text>
+  <text x="350" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">11 Route Modules</text>
+  <text x="350" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Swagger /docs</text>
+  <rect x="336" y="242" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="336" y="250" width="4" height="60" fill="#C58B62"/>
+  <text x="350" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Auth &amp; Security</text>
+  <text x="350" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">HS256 JWT + jti</text>
+  <text x="350" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">bcrypt (12 rounds)</text>
+  <text x="350" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Rate Limit Lockout</text>
+  <rect x="336" y="328" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="336" y="336" width="4" height="60" fill="#C58B62"/>
+  <text x="350" y="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Observability</text>
+  <text x="350" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">/health /live /ready</text>
+  <text x="350" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Audit Log Service</text>
+  <text x="350" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Secret Redaction</text>
+  <line x1="877" y1="262" x2="893" y2="262" stroke="#C58B62" stroke-width="2"/>
+  <polygon points="893,257 899,262 893,267" fill="#C58B62"/>
+  <rect x="616" y="110" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="610" y="104" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.2"/>
+  <rect x="610" y="104" width="264" height="34" rx="10" fill="#C58B62"/>
+  <rect x="610" y="128" width="264" height="10" fill="#C58B62"/>
+  <text x="742" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">03 // DOMAIN CORE</text>
+  <rect x="624" y="156" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="624" y="164" width="4" height="60" fill="#C58B62"/>
+  <text x="638" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Threats &amp; Incidents</text>
+  <text x="638" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">Risk Scoring Engine</text>
+  <text x="638" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Step 14 Reasoning</text>
+  <text x="638" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Incident Lifecycle</text>
+  <rect x="624" y="242" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="624" y="250" width="4" height="60" fill="#C58B62"/>
+  <text x="638" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Evidence &amp; Memory</text>
+  <text x="638" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">Clip Verification</text>
+  <text x="638" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Security Context</text>
+  <text x="638" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Retention &amp; Query</text>
+  <rect x="624" y="328" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="624" y="336" width="4" height="60" fill="#C58B62"/>
+  <text x="638" y="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Investigations</text>
+  <text x="638" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">Dossier CRUD</text>
+  <text x="638" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">AI Execution API</text>
+  <text x="638" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Audit Trail Hooks</text>
+  <rect x="904" y="110" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="898" y="104" width="264" height="316" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.2"/>
+  <rect x="898" y="104" width="264" height="34" rx="10" fill="#C58B62"/>
+  <rect x="898" y="128" width="264" height="10" fill="#C58B62"/>
+  <text x="1030" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">04 // DATA &amp; TESTS</text>
+  <rect x="912" y="156" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="912" y="164" width="4" height="60" fill="#C58B62"/>
+  <text x="926" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Database &amp; Alembic</text>
+  <text x="926" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">SQLite / PostgreSQL</text>
+  <text x="926" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">4 Schema Migrations</text>
+  <text x="926" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Demo Seed Runner</text>
+  <rect x="912" y="242" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="912" y="250" width="4" height="60" fill="#C58B62"/>
+  <text x="926" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Cache &amp; Storage</text>
+  <text x="926" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">Redis (:6379)</text>
+  <text x="926" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">Object Store (:9000)</text>
+  <text x="926" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">APScheduler Jobs</text>
+  <rect x="912" y="328" width="236" height="76" rx="8" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="912" y="336" width="4" height="60" fill="#C58B62"/>
+  <text x="926" y="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E5E7EB">Pytest Suite</text>
+  <text x="926" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#C58B62">17 Test Files</text>
+  <text x="926" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">164 Passing Tests</text>
+  <text x="926" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="400" fill="#E5E7EB">In-Memory SQLite</text>
+</svg>

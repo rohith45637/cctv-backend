@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-labelledby="banner-title">
+  <title id="banner-title">CCTV Security Core — Obsidian Copper Repository Banner</title>
+  <rect x="0" y="0" width="1200" height="260" fill="#151515"/>
+
+  <!-- Layered 3D Copper Frame -->
+  <rect x="26" y="26" width="1152" height="212" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="18" y="18" width="1152" height="212" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <rect x="44" y="18" width="180" height="5" fill="#C58B62"/>
+
+  <!-- Left Layered 3D Emblem Box -->
+  <rect x="54" y="64" width="120" height="120" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="48" y="58" width="120" height="120" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+
+  <rect x="74" y="92" width="52" height="36" rx="6" fill="none" stroke="#E5E7EB" stroke-width="2.5"/>
+  <polygon points="126,102 144,94 144,126 126,118" fill="none" stroke="#C58B62" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="100" cy="110" r="10" fill="none" stroke="#C58B62" stroke-width="2.2"/>
+  <circle cx="100" cy="110" r="3.5" fill="#E5E7EB"/>
+  <line x1="82" y1="142" x2="134" y2="142" stroke="#C58B62" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Status & Category -->
+  <rect x="202" y="50" width="169" height="28" rx="6" fill="#C58B62"/>
+  <text x="286" y="68.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">FASTAPI BACKEND</text>
+  <text x="387" y="68.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">ROHITH45637 // SURVEILLANCE INTELLIGENCE</text>
+
+  <!-- Title & Tagline -->
+  <text x="202" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#E5E7EB">CCTV Security Core</text>
+  <text x="202" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#E5E7EB">Authoritative backend for camera events, RBAC, evidence lifecycle, security memory, and AI investigations.</text>
+
+  <!-- Stack Pills -->
+  <rect x="202" y="170" width="196" height="32" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="300" y="190.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">FastAPI + Pydantic</text>
+  <rect x="412" y="170" width="196" height="32" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="510" y="190.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">SQLAlchemy + Alembic</text>
+  <rect x="622" y="170" width="196" height="32" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="720" y="190.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">JWT + RBAC</text>
+  <rect x="832" y="170" width="196" height="32" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="930" y="190.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">164 Pytest Tests</text>
+
+  <!-- Top-Right Circuit Accents -->
+  <line x1="1032" y1="58" x2="1136" y2="58" stroke="#C58B62" stroke-width="1.5"/>
+  <circle cx="1136" cy="58" r="4" fill="#C58B62"/>
+  <line x1="1064" y1="74" x2="1136" y2="74" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="1064" cy="74" r="3" fill="#E5E7EB"/>
+</svg>
